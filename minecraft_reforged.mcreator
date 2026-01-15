@@ -1,0 +1,2561 @@
+{
+  "mod_elements": [
+    {
+      "name": "SteelIngot",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "steel_ingot",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/minecraft_reforged/models/item/steel_ingot.json",
+          "src/main/java/net/mcreator/minecraft_reforged/item/SteelIngotItem.java"
+        ]
+      }
+    },
+    {
+      "name": "ReforgedResources",
+      "type": "tab",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "reforged_resources",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "Carbon",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "carbon",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/minecraft_reforged/models/item/carbon.json",
+          "src/main/java/net/mcreator/minecraft_reforged/item/CarbonItem.java"
+        ]
+      }
+    },
+    {
+      "name": "CarbonBurn",
+      "type": "itemextension",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "carbon_burn",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "RefinerGUI",
+      "type": "gui",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "refiner_gui",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/minecraft_reforged/world/inventory/RefinerGUIMenu.java",
+          "src/main/java/net/mcreator/minecraft_reforged/client/gui/RefinerGUIScreen.java"
+        ]
+      },
+      "path": "~/Refiner/GUI"
+    },
+    {
+      "name": "RefinerBlockAdded",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "refiner_block_added",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/minecraft_reforged/procedures/RefinerBlockAddedProcedure.java"
+        ]
+      },
+      "path": "~/Refiner/Blocks"
+    },
+    {
+      "name": "CoalRefiner",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "refiner",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/minecraft_reforged/block/entity/CoalRefinerBlockEntity.java",
+          "src/main/resources/assets/minecraft_reforged/models/item/refiner.json",
+          "src/main/resources/assets/minecraft_reforged/models/block/refiner.json",
+          "src/main/resources/assets/minecraft_reforged/blockstates/refiner.json",
+          "src/main/java/net/mcreator/minecraft_reforged/block/CoalRefinerBlock.java",
+          "src/main/resources/data/minecraft_reforged/loot_table/blocks/refiner.json"
+        ]
+      },
+      "path": "~/Refiner/Blocks"
+    },
+    {
+      "name": "RefinerBlockstates",
+      "type": "blockstates",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "refiner_blockstates",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/minecraft_reforged/models/block/refiner_blockstates_blockstate_0.json"
+        ]
+      },
+      "path": "~/Refiner/Blocks"
+    },
+    {
+      "name": "SulfurDust",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sulfur_dust",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/minecraft_reforged/models/item/sulfur_dust.json",
+          "src/main/java/net/mcreator/minecraft_reforged/item/SulfurDustItem.java"
+        ]
+      }
+    },
+    {
+      "name": "Ash",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ash",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/minecraft_reforged/models/item/ash.json",
+          "src/main/java/net/mcreator/minecraft_reforged/item/AshItem.java"
+        ]
+      }
+    },
+    {
+      "name": "FuelProcedure",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fuel_procedure",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/minecraft_reforged/procedures/FuelProcedureProcedure.java"
+        ]
+      },
+      "path": "~/Refiner/Blocks"
+    },
+    {
+      "name": "CustomRefiningRecipe",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "custom_refining_recipe1",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/minecraft_reforged/procedures/CustomRefiningRecipeProcedure.java"
+        ]
+      },
+      "path": "~/Refiner/Blocks"
+    },
+    {
+      "name": "RefinerRecipes",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "refiner_recipes",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/minecraft_reforged/procedures/RefinerRecipesProcedure.java"
+        ]
+      },
+      "path": "~/Refiner/Blocks"
+    },
+    {
+      "name": "RefiningProcedure",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "refining_procedure",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/minecraft_reforged/procedures/RefiningProcedureProcedure.java"
+        ]
+      },
+      "path": "~/Refiner/Blocks"
+    },
+    {
+      "name": "CoalRefinerOnTickUpdate",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "coal_refiner_on_tick_update",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "blockstate",
+            "type": "blockstate"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/minecraft_reforged/procedures/CoalRefinerOnTickUpdateProcedure.java"
+        ]
+      },
+      "path": "~/Refiner/Blocks"
+    },
+    {
+      "name": "DisplayCondition0",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "display_condition_0",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/minecraft_reforged/procedures/DisplayCondition0Procedure.java"
+        ]
+      },
+      "path": "~/Refiner/GUI/refining"
+    },
+    {
+      "name": "DisplayCondition1",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "display_condition_1",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/minecraft_reforged/procedures/DisplayCondition1Procedure.java"
+        ]
+      },
+      "path": "~/Refiner/GUI/refining"
+    },
+    {
+      "name": "DisplayCondition2",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "display_condition_2",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/minecraft_reforged/procedures/DisplayCondition2Procedure.java"
+        ]
+      },
+      "path": "~/Refiner/GUI/refining"
+    },
+    {
+      "name": "DisplayCondition3",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "display_condition_3",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/minecraft_reforged/procedures/DisplayCondition3Procedure.java"
+        ]
+      },
+      "path": "~/Refiner/GUI/refining"
+    },
+    {
+      "name": "DisplayCondition4",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "display_condition_4",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/minecraft_reforged/procedures/DisplayCondition4Procedure.java"
+        ]
+      },
+      "path": "~/Refiner/GUI/refining"
+    },
+    {
+      "name": "DisplayCondition5",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "display_condition_5",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/minecraft_reforged/procedures/DisplayCondition5Procedure.java"
+        ]
+      },
+      "path": "~/Refiner/GUI/refining"
+    },
+    {
+      "name": "DisplayCondition6",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "display_condition_6",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/minecraft_reforged/procedures/DisplayCondition6Procedure.java"
+        ]
+      },
+      "path": "~/Refiner/GUI/refining"
+    },
+    {
+      "name": "DisplayCondition7",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "display_condition_7",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/minecraft_reforged/procedures/DisplayCondition7Procedure.java"
+        ]
+      },
+      "path": "~/Refiner/GUI/refining"
+    },
+    {
+      "name": "DisplayCondition8",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "display_condition_8",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/minecraft_reforged/procedures/DisplayCondition8Procedure.java"
+        ]
+      },
+      "path": "~/Refiner/GUI/refining"
+    },
+    {
+      "name": "DisplayCondition9",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "display_condition_9",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/minecraft_reforged/procedures/DisplayCondition9Procedure.java"
+        ]
+      },
+      "path": "~/Refiner/GUI/refining"
+    },
+    {
+      "name": "DisplayCondition10",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "display_condition_10",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/minecraft_reforged/procedures/DisplayCondition10Procedure.java"
+        ]
+      },
+      "path": "~/Refiner/GUI/refining"
+    },
+    {
+      "name": "RefinerRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "refiner_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/minecraft_reforged/recipe/refiner_recipe.json",
+          "src/main/resources/data/minecraft_reforged/advancement/recipes/refiner_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "FuelCondition0",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fuel_condition_0",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/minecraft_reforged/procedures/FuelCondition0Procedure.java"
+        ]
+      },
+      "path": "~/Refiner/GUI/fuel"
+    },
+    {
+      "name": "FuelCondition1",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fuel_condition_1",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/minecraft_reforged/procedures/FuelCondition1Procedure.java"
+        ]
+      },
+      "path": "~/Refiner/GUI/fuel"
+    },
+    {
+      "name": "FuelCondition2",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fuel_condition_2",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/minecraft_reforged/procedures/FuelCondition2Procedure.java"
+        ]
+      },
+      "path": "~/Refiner/GUI/fuel"
+    },
+    {
+      "name": "FuelCondition3",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fuel_condition_3",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/minecraft_reforged/procedures/FuelCondition3Procedure.java"
+        ]
+      },
+      "path": "~/Refiner/GUI/fuel"
+    },
+    {
+      "name": "FuelCondition4",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fuel_condition_4",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/minecraft_reforged/procedures/FuelCondition4Procedure.java"
+        ]
+      },
+      "path": "~/Refiner/GUI/fuel"
+    },
+    {
+      "name": "FuelCondition5",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fuel_condition_5",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/minecraft_reforged/procedures/FuelCondition5Procedure.java"
+        ]
+      },
+      "path": "~/Refiner/GUI/fuel"
+    },
+    {
+      "name": "FuelCondition6",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fuel_condition_6",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/minecraft_reforged/procedures/FuelCondition6Procedure.java"
+        ]
+      },
+      "path": "~/Refiner/GUI/fuel"
+    },
+    {
+      "name": "FuelCondition7",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fuel_condition_7",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/minecraft_reforged/procedures/FuelCondition7Procedure.java"
+        ]
+      },
+      "path": "~/Refiner/GUI/fuel"
+    },
+    {
+      "name": "FuelCondition8",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fuel_condition_8",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/minecraft_reforged/procedures/FuelCondition8Procedure.java"
+        ]
+      },
+      "path": "~/Refiner/GUI/fuel"
+    },
+    {
+      "name": "FuelCondition9",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fuel_condition_9",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/minecraft_reforged/procedures/FuelCondition9Procedure.java"
+        ]
+      },
+      "path": "~/Refiner/GUI/fuel"
+    },
+    {
+      "name": "FuelCondition10",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "fuel_condition_10",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/minecraft_reforged/procedures/FuelCondition10Procedure.java"
+        ]
+      },
+      "path": "~/Refiner/GUI/fuel"
+    },
+    {
+      "name": "MakeItStronger",
+      "type": "achievement",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "make_it_stronger",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/minecraft_reforged/advancement/make_it_stronger.json"
+        ]
+      }
+    },
+    {
+      "name": "AlloyerGui",
+      "type": "gui",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "alloyer_gui",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/minecraft_reforged/client/gui/AlloyerGuiScreen.java",
+          "src/main/java/net/mcreator/minecraft_reforged/world/inventory/AlloyerGuiMenu.java"
+        ]
+      },
+      "path": "~/Alloyer/GUI"
+    },
+    {
+      "name": "HardenedNetheriteIngot",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "hardened_netherite_ingot",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/minecraft_reforged/item/HardenedNetheriteIngotItem.java",
+          "src/main/resources/assets/minecraft_reforged/models/item/hardened_netherite_ingot.json"
+        ]
+      }
+    },
+    {
+      "name": "HardenedNetheriteRecipe",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "hardened_netherite_recipe",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/minecraft_reforged/procedures/HardenedNetheriteRecipeProcedure.java"
+        ]
+      },
+      "path": "~/Refiner/Blocks"
+    },
+    {
+      "name": "Alloyer",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "alloyer",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/minecraft_reforged/models/block/alloyer.json",
+          "src/main/java/net/mcreator/minecraft_reforged/block/entity/AlloyerBlockEntity.java",
+          "src/main/resources/assets/minecraft_reforged/blockstates/alloyer.json",
+          "src/main/resources/assets/minecraft_reforged/models/item/alloyer.json",
+          "src/main/java/net/mcreator/minecraft_reforged/block/AlloyerBlock.java",
+          "src/main/resources/data/minecraft_reforged/loot_table/blocks/alloyer.json"
+        ]
+      },
+      "path": "~/Alloyer/Blocks"
+    },
+    {
+      "name": "AlloyerBlockstates",
+      "type": "blockstates",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "alloyer_blockstates",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/minecraft_reforged/models/block/alloyer_blockstates_blockstate_0.json"
+        ]
+      },
+      "path": "~/Alloyer/Blocks"
+    },
+    {
+      "name": "AlloyerBlockAdded",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "alloyer_block_added",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/minecraft_reforged/procedures/AlloyerBlockAddedProcedure.java"
+        ]
+      },
+      "path": "~/Alloyer/Blocks"
+    },
+    {
+      "name": "SteelRecipe",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "steel_recipe",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/minecraft_reforged/procedures/SteelRecipeProcedure.java"
+        ]
+      },
+      "path": "~/Alloyer/Blocks/Recipes"
+    },
+    {
+      "name": "AlloyerRecipes",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "alloyer_recipes",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/minecraft_reforged/procedures/AlloyerRecipesProcedure.java"
+        ]
+      },
+      "path": "~/Alloyer/Blocks/Recipes"
+    },
+    {
+      "name": "AlloyFuelProcedure",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "alloy_fuel_procedure",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/minecraft_reforged/procedures/AlloyFuelProcedureProcedure.java"
+        ]
+      },
+      "path": "~/Alloyer/Blocks"
+    },
+    {
+      "name": "AlloyProcedure",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "alloy_procedure",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/minecraft_reforged/procedures/AlloyProcedureProcedure.java"
+        ]
+      },
+      "path": "~/Alloyer/Blocks"
+    },
+    {
+      "name": "AlloyerOnTickUpdate",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "alloyer_on_tick_update",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "blockstate",
+            "type": "blockstate"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/minecraft_reforged/procedures/AlloyerOnTickUpdateProcedure.java"
+        ]
+      },
+      "path": "~/Alloyer/Blocks"
+    },
+    {
+      "name": "SolarGeneratorOnTickUpdate",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "solar_generator_on_tick_update",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/minecraft_reforged/procedures/SolarGeneratorOnTickUpdateProcedure.java"
+        ]
+      },
+      "path": "~/Solar Generator"
+    },
+    {
+      "name": "SolarGenerator",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "solar_generator",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/minecraft_reforged/block/SolarGeneratorBlock.java",
+          "src/main/resources/assets/minecraft_reforged/models/item/solar_generator.json",
+          "src/main/resources/data/minecraft_reforged/loot_table/blocks/solar_generator.json",
+          "src/main/resources/assets/minecraft_reforged/blockstates/solar_generator.json",
+          "src/main/resources/assets/minecraft_reforged/models/block/solar_generator.json"
+        ]
+      },
+      "path": "~/Solar Generator"
+    },
+    {
+      "name": "SolarPanel",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "solar_panel",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/minecraft_reforged/item/SolarPanelItem.java",
+          "src/main/resources/assets/minecraft_reforged/models/item/solar_panel.json"
+        ]
+      }
+    },
+    {
+      "name": "SolarPanelRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "solar_panel_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/minecraft_reforged/recipe/solar_panel_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "SolarGeneratorRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "solar_generator_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/minecraft_reforged/recipe/solar_generator_recipe.json",
+          "src/main/resources/data/minecraft_reforged/advancement/recipes/solar_generator_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "AlloyerRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "alloyer_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/minecraft_reforged/recipe/alloyer_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "BatteryOnTickUpdate",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "battery_on_tick_update",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/minecraft_reforged/procedures/BatteryOnTickUpdateProcedure.java"
+        ]
+      },
+      "path": "~/batteries"
+    },
+    {
+      "name": "Battery",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "battery_base",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/minecraft_reforged/loot_table/blocks/battery_base.json",
+          "src/main/resources/assets/minecraft_reforged/models/item/battery_base.json",
+          "src/main/java/net/mcreator/minecraft_reforged/block/entity/BatteryBlockEntity.java",
+          "src/main/resources/assets/minecraft_reforged/models/block/battery_base.json",
+          "src/main/resources/assets/minecraft_reforged/blockstates/battery_base.json",
+          "src/main/java/net/mcreator/minecraft_reforged/block/BatteryBlock.java"
+        ]
+      },
+      "path": "~/batteries/Base"
+    },
+    {
+      "name": "EnergyTesterRightclickedOnBlock",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "energy_tester_rightclicked_on_block",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "direction",
+            "type": "direction"
+          },
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/minecraft_reforged/procedures/EnergyTesterRightclickedOnBlockProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "EnergyTester",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "energy_tester",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/minecraft_reforged/item/EnergyTesterItem.java",
+          "src/main/resources/assets/minecraft_reforged/models/item/energy_tester.json"
+        ]
+      }
+    },
+    {
+      "name": "EnergyTesterRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "energy_tester_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/minecraft_reforged/recipe/energy_tester_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "BatteryRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "battery_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/minecraft_reforged/recipe/battery_recipe.json"
+        ]
+      },
+      "path": "~/batteries/Base"
+    },
+    {
+      "name": "NetheriteRecipe",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "netherite_recipe",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/minecraft_reforged/procedures/NetheriteRecipeProcedure.java"
+        ]
+      },
+      "path": "~/Alloyer/Blocks/Recipes"
+    },
+    {
+      "name": "ReforgedMachines",
+      "type": "tab",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "reforged_machines",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "PalladiumIngot",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "palladium_ingot",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/minecraft_reforged/models/item/palladium_ingot.json",
+          "src/main/java/net/mcreator/minecraft_reforged/item/PalladiumIngotItem.java"
+        ]
+      }
+    },
+    {
+      "name": "PlatinumIngot",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "platinum_ingot",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/minecraft_reforged/item/PlatinumIngotItem.java",
+          "src/main/resources/assets/minecraft_reforged/models/item/platinum_ingot.json"
+        ]
+      }
+    },
+    {
+      "name": "RawPalladium",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "raw_palladium",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/minecraft_reforged/item/RawPalladiumItem.java",
+          "src/main/resources/assets/minecraft_reforged/models/item/raw_palladium.json"
+        ]
+      }
+    },
+    {
+      "name": "RawPlatinum",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "raw_platinum",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/minecraft_reforged/models/item/raw_platinum.json",
+          "src/main/java/net/mcreator/minecraft_reforged/item/RawPlatinumItem.java"
+        ]
+      }
+    },
+    {
+      "name": "PalladiumSmelt",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "palladium_smelt",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/minecraft_reforged/advancement/recipes/palladium_smelt.json",
+          "src/main/resources/data/minecraft_reforged/recipe/palladium_smelt.json"
+        ]
+      }
+    },
+    {
+      "name": "PlatinumSmelt",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "platinum_smelt",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/minecraft_reforged/recipe/platinum_smelt.json",
+          "src/main/resources/data/minecraft_reforged/advancement/recipes/platinum_smelt.json"
+        ]
+      }
+    },
+    {
+      "name": "PalladiumOre",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "palladium_ore",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/minecraft_reforged/models/item/palladium_ore.json",
+          "src/main/resources/data/minecraft_reforged/worldgen/configured_feature/palladium_ore.json",
+          "src/main/java/net/mcreator/minecraft_reforged/block/PalladiumOreBlock.java",
+          "src/main/resources/assets/minecraft_reforged/models/block/palladium_ore.json",
+          "src/main/resources/data/minecraft_reforged/neoforge/biome_modifier/palladium_ore_biome_modifier.json",
+          "src/main/resources/data/minecraft_reforged/worldgen/placed_feature/palladium_ore.json",
+          "src/main/resources/data/minecraft_reforged/loot_table/blocks/palladium_ore.json",
+          "src/main/resources/assets/minecraft_reforged/blockstates/palladium_ore.json"
+        ]
+      }
+    },
+    {
+      "name": "PlatinumOre",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "platinum_ore",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/minecraft_reforged/blockstates/platinum_ore.json",
+          "src/main/resources/data/minecraft_reforged/neoforge/biome_modifier/platinum_ore_biome_modifier.json",
+          "src/main/resources/assets/minecraft_reforged/models/block/platinum_ore.json",
+          "src/main/resources/data/minecraft_reforged/worldgen/configured_feature/platinum_ore.json",
+          "src/main/resources/assets/minecraft_reforged/models/item/platinum_ore.json",
+          "src/main/resources/data/minecraft_reforged/worldgen/placed_feature/platinum_ore.json",
+          "src/main/java/net/mcreator/minecraft_reforged/block/PlatinumOreBlock.java",
+          "src/main/resources/data/minecraft_reforged/loot_table/blocks/platinum_ore.json"
+        ]
+      }
+    },
+    {
+      "name": "ErraditeIngot",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "erradite_ingot",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/minecraft_reforged/item/ErraditeIngotItem.java",
+          "src/main/resources/assets/minecraft_reforged/models/item/erradite_ingot.json"
+        ]
+      }
+    },
+    {
+      "name": "GravrumRecipe",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "gravrum_recipe",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/minecraft_reforged/procedures/GravrumRecipeProcedure.java"
+        ]
+      },
+      "path": "~/Refiner/Blocks"
+    },
+    {
+      "name": "Radiation",
+      "type": "damagetype",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "radiation",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/minecraft_reforged/damage_type/radiation.json"
+        ]
+      }
+    },
+    {
+      "name": "RadiationSicknessOnEffectActiveTick",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "radiation_sickness_on_effect_active_tick",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/minecraft_reforged/procedures/RadiationSicknessOnEffectActiveTickProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "RadiationSickness",
+      "type": "potioneffect",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "radiation_sickness",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/minecraft_reforged/potion/RadiationSicknessMobEffect.java"
+        ]
+      }
+    },
+    {
+      "name": "GravrumIngot",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "gravrum_ingot",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/minecraft_reforged/models/item/gravrum_ingot.json",
+          "src/main/java/net/mcreator/minecraft_reforged/item/GravrumIngotItem.java"
+        ]
+      }
+    },
+    {
+      "name": "GravrumIngotItemInInventoryTick",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "gravrum_ingot_item_in_inventory_tick",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/minecraft_reforged/procedures/GravrumIngotItemInInventoryTickProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "ErraditeIngotItemInInventoryTick",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "erradite_ingot_item_in_inventory_tick",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/minecraft_reforged/procedures/ErraditeIngotItemInInventoryTickProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "ErraditeTrade",
+      "type": "villagertrade",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "erradite_trade",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "SteelArmor",
+      "type": "armor",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "steel_armor",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/minecraft_reforged/models/item/steel_armor_leggings.json",
+          "src/main/resources/assets/minecraft_reforged/models/item/steel_armor_chestplate.json",
+          "src/main/resources/assets/minecraft_reforged/models/item/steel_armor_helmet.json",
+          "src/main/java/net/mcreator/minecraft_reforged/item/SteelArmorItem.java",
+          "src/main/resources/assets/minecraft_reforged/models/item/steel_armor_boots.json"
+        ]
+      }
+    },
+    {
+      "name": "SteelArmorHelmetRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "steel_armor_helmet_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/minecraft_reforged/advancement/recipes/steel_armor_helmet_recipe.json",
+          "src/main/resources/data/minecraft_reforged/recipe/steel_armor_helmet_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "SteelArmorChestplateRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "steel_armor_chestplate_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/minecraft_reforged/recipe/steel_armor_chestplate_recipe.json",
+          "src/main/resources/data/minecraft_reforged/advancement/recipes/steel_armor_chestplate_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "SteelArmorLeggingsRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "steel_armor_leggings_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/minecraft_reforged/recipe/steel_armor_leggings_recipe.json",
+          "src/main/resources/data/minecraft_reforged/advancement/recipes/steel_armor_leggings_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "SteelArmorBootsRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "steel_armor_boots_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/minecraft_reforged/recipe/steel_armor_boots_recipe.json",
+          "src/main/resources/data/minecraft_reforged/advancement/recipes/steel_armor_boots_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "SteelPickaxe",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "steel_pickaxe",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/minecraft_reforged/models/item/steel_pickaxe.json",
+          "src/main/java/net/mcreator/minecraft_reforged/item/SteelPickaxeItem.java"
+        ]
+      }
+    },
+    {
+      "name": "SteelAxe",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "steel_axe",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/minecraft_reforged/models/item/steel_axe.json",
+          "src/main/java/net/mcreator/minecraft_reforged/item/SteelAxeItem.java"
+        ]
+      }
+    },
+    {
+      "name": "SteelSword",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "steel_sword",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/minecraft_reforged/item/SteelSwordItem.java",
+          "src/main/resources/assets/minecraft_reforged/models/item/steel_sword.json"
+        ]
+      }
+    },
+    {
+      "name": "SteelShovel",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "steel_shovel",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/minecraft_reforged/item/SteelShovelItem.java",
+          "src/main/resources/assets/minecraft_reforged/models/item/steel_shovel.json"
+        ]
+      }
+    },
+    {
+      "name": "SteelHoe",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "steel_hoe",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/minecraft_reforged/models/item/steel_hoe.json",
+          "src/main/java/net/mcreator/minecraft_reforged/item/SteelHoeItem.java"
+        ]
+      }
+    },
+    {
+      "name": "SteelPickaxeRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "steel_pickaxe_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/minecraft_reforged/advancement/recipes/steel_pickaxe_recipe.json",
+          "src/main/resources/data/minecraft_reforged/recipe/steel_pickaxe_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "SteelAxeRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "steel_axe_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/minecraft_reforged/recipe/steel_axe_recipe.json",
+          "src/main/resources/data/minecraft_reforged/advancement/recipes/steel_axe_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "SteelSwordRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "steel_sword_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/minecraft_reforged/recipe/steel_sword_recipe.json",
+          "src/main/resources/data/minecraft_reforged/advancement/recipes/steel_sword_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "SteelShovelRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "steel_shovel_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/minecraft_reforged/recipe/steel_shovel_recipe.json",
+          "src/main/resources/data/minecraft_reforged/advancement/recipes/steel_shovel_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "SteelHoeRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "steel_hoe_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/minecraft_reforged/recipe/steel_hoe_recipe.json",
+          "src/main/resources/data/minecraft_reforged/advancement/recipes/steel_hoe_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "BatteryUpgraded",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "battery_upgraded",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/minecraft_reforged/block/entity/BatteryUpgradedBlockEntity.java",
+          "src/main/resources/data/minecraft_reforged/loot_table/blocks/battery_upgraded.json",
+          "src/main/resources/assets/minecraft_reforged/models/item/battery_upgraded.json",
+          "src/main/resources/assets/minecraft_reforged/blockstates/battery_upgraded.json",
+          "src/main/resources/assets/minecraft_reforged/models/block/battery_upgraded.json",
+          "src/main/java/net/mcreator/minecraft_reforged/block/BatteryUpgradedBlock.java"
+        ]
+      },
+      "path": "~/batteries/Upgraded"
+    },
+    {
+      "name": "SuperchargedRedstoneRecipe",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "supercharged_redstone_recipe",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "return_type": "logic",
+        "files": [
+          "src/main/java/net/mcreator/minecraft_reforged/procedures/SuperchargedRedstoneRecipeProcedure.java"
+        ]
+      },
+      "path": "~/Refiner/Blocks"
+    },
+    {
+      "name": "SuperchargedRedstoneBlock",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "supercharged_redstone_block",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/minecraft_reforged/blockstates/supercharged_redstone_block.json",
+          "src/main/java/net/mcreator/minecraft_reforged/block/SuperchargedRedstoneBlockBlock.java",
+          "src/main/resources/assets/minecraft_reforged/models/item/supercharged_redstone_block.json",
+          "src/main/resources/data/minecraft_reforged/loot_table/blocks/supercharged_redstone_block.json",
+          "src/main/resources/assets/minecraft_reforged/models/block/supercharged_redstone_block.json"
+        ]
+      }
+    },
+    {
+      "name": "TitaniumOre",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "titanium_ore",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/minecraft_reforged/worldgen/configured_feature/titanium_ore.json",
+          "src/main/resources/assets/minecraft_reforged/blockstates/titanium_ore.json",
+          "src/main/resources/data/minecraft_reforged/neoforge/biome_modifier/titanium_ore_biome_modifier.json",
+          "src/main/resources/assets/minecraft_reforged/models/item/titanium_ore.json",
+          "src/main/resources/assets/minecraft_reforged/models/block/titanium_ore.json",
+          "src/main/resources/data/minecraft_reforged/worldgen/placed_feature/titanium_ore.json",
+          "src/main/java/net/mcreator/minecraft_reforged/block/TitaniumOreBlock.java",
+          "src/main/resources/data/minecraft_reforged/loot_table/blocks/titanium_ore.json"
+        ]
+      }
+    },
+    {
+      "name": "RawTitanium",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "raw_titanium",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/minecraft_reforged/item/RawTitaniumItem.java",
+          "src/main/resources/assets/minecraft_reforged/models/item/raw_titanium.json"
+        ]
+      }
+    },
+    {
+      "name": "TitaniumIngot",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "titanium_ingot",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/minecraft_reforged/models/item/titanium_ingot.json",
+          "src/main/java/net/mcreator/minecraft_reforged/item/TitaniumIngotItem.java"
+        ]
+      }
+    },
+    {
+      "name": "TitaniumSmelt",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "titanium_smelt",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/minecraft_reforged/recipe/titanium_smelt.json",
+          "src/main/resources/data/minecraft_reforged/advancement/recipes/titanium_smelt.json"
+        ]
+      }
+    },
+    {
+      "name": "SealedStorageChamberGUI",
+      "type": "gui",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sealed_storage_chamber_gui",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/minecraft_reforged/world/inventory/SealedStorageChamberGUIMenu.java",
+          "src/main/java/net/mcreator/minecraft_reforged/client/gui/SealedStorageChamberGUIScreen.java"
+        ]
+      }
+    },
+    {
+      "name": "SpaceStone",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "space_stone",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/minecraft_reforged/models/item/space_stone.json",
+          "src/main/resources/assets/minecraft_reforged/models/block/space_stone.json",
+          "src/main/java/net/mcreator/minecraft_reforged/block/SpaceStoneBlock.java",
+          "src/main/resources/data/minecraft_reforged/loot_table/blocks/space_stone.json",
+          "src/main/resources/assets/minecraft_reforged/blockstates/space_stone.json"
+        ]
+      }
+    },
+    {
+      "name": "AstroidFields",
+      "type": "biome",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "asteroid_fields",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/minecraft_reforged/worldgen/biome/asteroid_fields.json"
+        ]
+      }
+    },
+    {
+      "name": "Space",
+      "type": "dimension",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "space",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/minecraft_reforged/dimension_type/space.json",
+          "src/main/resources/data/minecraft_reforged/dimension/space.json",
+          "src/main/java/net/mcreator/minecraft_reforged/world/dimension/SpaceDimension.java"
+        ]
+      }
+    },
+    {
+      "name": "LithiumIngot",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "lithium_ingot",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mcreator/minecraft_reforged/item/LithiumIngotItem.java",
+          "src/main/resources/assets/minecraft_reforged/models/item/lithium_ingot.json"
+        ]
+      }
+    },
+    {
+      "name": "SulfurOre",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sulfur_ore",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/minecraft_reforged/neoforge/biome_modifier/sulfur_ore_biome_modifier.json",
+          "src/main/resources/data/minecraft_reforged/worldgen/configured_feature/sulfur_ore.json",
+          "src/main/resources/data/minecraft_reforged/worldgen/placed_feature/sulfur_ore.json",
+          "src/main/java/net/mcreator/minecraft_reforged/block/SulfurOreBlock.java",
+          "src/main/resources/assets/minecraft_reforged/blockstates/sulfur_ore.json",
+          "src/main/resources/data/minecraft_reforged/loot_table/blocks/sulfur_ore.json",
+          "src/main/resources/assets/minecraft_reforged/models/item/sulfur_ore.json",
+          "src/main/resources/assets/minecraft_reforged/models/block/sulfur_ore.json"
+        ]
+      }
+    },
+    {
+      "name": "OnTickUpdateCheckYLevel",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "on_tick_update_check_y_level",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/net/mcreator/minecraft_reforged/procedures/OnTickUpdateCheckYLevelProcedure.java"
+        ]
+      }
+    }
+  ],
+  "variable_elements": [],
+  "sound_elements": [],
+  "tag_elements": {
+    "ITEMS:neoforge:ingots/steel": [
+      "CUSTOM:SteelIngot"
+    ],
+    "ITEMS:c:fuel/coal": [
+      "Items.COAL#0"
+    ],
+    "ITEMS:neoforge:dust/sulfur": [
+      "CUSTOM:SulfurDust"
+    ],
+    "ITEMS:neoforge:sulfur": [
+      "CUSTOM:SulfurDust"
+    ],
+    "BLOCKS:minecraft:mineable/pickaxe": [
+      "~CUSTOM:SulfurOre",
+      "~CUSTOM:SpaceStone",
+      "~CUSTOM:TitaniumOre",
+      "~CUSTOM:SuperchargedRedstoneBlock",
+      "~CUSTOM:BatteryUpgraded",
+      "~CUSTOM:PlatinumOre",
+      "~CUSTOM:PalladiumOre",
+      "~CUSTOM:Battery",
+      "~CUSTOM:SolarGenerator",
+      "~CUSTOM:Alloyer",
+      "~CUSTOM:CoalRefiner"
+    ],
+    "BLOCKS:minecraft:needs_iron_tool": [
+      "~CUSTOM:SulfurOre",
+      "~CUSTOM:PlatinumOre",
+      "~CUSTOM:PalladiumOre",
+      "~CUSTOM:Alloyer",
+      "~CUSTOM:CoalRefiner"
+    ],
+    "ITEMS:c:carbon": [
+      "CUSTOM:Carbon"
+    ],
+    "BLOCKS:minecraft:needs_stone_tool": [
+      "~CUSTOM:SpaceStone",
+      "~CUSTOM:SuperchargedRedstoneBlock",
+      "~CUSTOM:BatteryUpgraded",
+      "~CUSTOM:Battery",
+      "~CUSTOM:SolarGenerator"
+    ],
+    "ITEMS:minecraft:head_armor": [
+      "~CUSTOM:SteelArmor.helmet"
+    ],
+    "ITEMS:minecraft:chest_armor": [
+      "~CUSTOM:SteelArmor.body"
+    ],
+    "ITEMS:minecraft:leg_armor": [
+      "~CUSTOM:SteelArmor.legs"
+    ],
+    "ITEMS:minecraft:foot_armor": [
+      "~CUSTOM:SteelArmor.boots"
+    ],
+    "ITEMS:minecraft:pickaxes": [
+      "~CUSTOM:SteelPickaxe"
+    ],
+    "ITEMS:minecraft:axes": [
+      "~CUSTOM:SteelAxe"
+    ],
+    "ITEMS:minecraft:swords": [
+      "~CUSTOM:SteelSword"
+    ],
+    "ITEMS:minecraft:shovels": [
+      "~CUSTOM:SteelShovel"
+    ],
+    "ITEMS:minecraft:hoes": [
+      "~CUSTOM:SteelHoe"
+    ],
+    "BLOCKS:minecraft:needs_diamond_tool": [
+      "~CUSTOM:TitaniumOre"
+    ],
+    "BLOCKS:minecraft:overworld_carver_replaceables": [
+      "~CUSTOM:SpaceStone"
+    ]
+  },
+  "tab_element_order": {},
+  "language_map": {
+    "en_us": {
+      "item.minecraftreforged_resources.steel_ingot": "Steel Ingot",
+      "item.minecraftreforged_resources.steel_ingot.description_0": "An alloy of Carbon and Iron. Known for being strong",
+      "item_group.minecraftreforged_resources.reforged_resources": "Reforged: Resources",
+      "item.minecraftreforged_resources.carbon": "Carbon",
+      "item.minecraftreforged_resources.sulfur_dust": "Sulfur Dust",
+      "item.minecraftreforged_resources.ash": "Ash",
+      "gui.minecraftreforged_resources.refiner_gui.label_secondary": "secondary",
+      "gui.minecraftreforged_resources.refiner_gui.label_input": "input",
+      "gui.minecraftreforged_resources.refiner_gui.label_waste": "waste",
+      "gui.minecraftreforged_resources.refiner_gui.label_main": "main",
+      "block.minecraftreforged_resources.refiner": "Refiner",
+      "item.minecraft_reforged.steel_ingot.description_0": "An alloy of Carbon and Iron. Known for being strong",
+      "item.minecraft_reforged.steel_ingot": "Steel Ingot",
+      "item_group.minecraft_reforged.reforged_resources": "Reforged: Resources",
+      "item.minecraft_reforged.carbon": "Carbon",
+      "block.minecraft_reforged.refiner": "Refiner",
+      "item.minecraft_reforged.sulfur_dust": "Sulfur Dust",
+      "item.minecraft_reforged.ash": "Ash",
+      "advancements.make_it_stronger.descr": "Reinforced",
+      "advancements.make_it_stronger.title": "Make It Stronger",
+      "item.minecraft_reforged.hardened_netherite_ingot": "Hardened Netherite Ingot",
+      "block.minecraft_reforged.alloyer": "Alloyer",
+      "block.minecraft_reforged.solar_generator": "Solar Generator",
+      "item.minecraft_reforged.solar_panel": "Solar Panel",
+      "block.minecraft_reforged.battery": "Battery",
+      "item.minecraft_reforged.energy_tester": "Energy Tester",
+      "item_group.minecraft_reforged.reforged_machines": "Reforged: Machines",
+      "block.minecraft_reforged.refiner.description_0": "A basic refiner. powered by coal",
+      "item.minecraft_reforged.palladium_ingot": "Palladium Ingot",
+      "item.minecraft_reforged.platinum_ingot": "Platinum Ingot",
+      "item.minecraft_reforged.raw_palladium": "Raw Palladium",
+      "item.minecraft_reforged.raw_platinum": "Raw Platinum",
+      "block.minecraft_reforged.palladium_ore": "Palladium Ore",
+      "block.minecraft_reforged.platinum_ore": "Platinum Ore",
+      "item.minecraft_reforged.erradite_ingot": "Erradite Ingot",
+      "death.attack.radiation": "%1$s died of radiation sickness",
+      "death.attack.radiation.player": "%1$s was irradiated while trying to escape %2$s",
+      "death.attack.radiation.item": "%1$s was irradiated while being attacked by %2$s using %3$s",
+      "effect.minecraft_reforged.radiation_sickness": "Radiation Sickness",
+      "item.minecraft_reforged.gravrum_ingot": "Gravrum Ingot",
+      "item.minecraft_reforged.steel_armor_helmet": "Steel Helmet",
+      "item.minecraft_reforged.steel_armor_chestplate": "Steel Chestplate",
+      "item.minecraft_reforged.steel_armor_boots": "Steel Boots",
+      "item.minecraft_reforged.steel_armor_leggings": "Steel Leggings",
+      "item.minecraft_reforged.steel_pickaxe": "Steel Pickaxe",
+      "item.minecraft_reforged.steel_axe": "Steel Axe",
+      "item.minecraft_reforged.steel_sword": "Steel Sword",
+      "item.minecraft_reforged.steel_shovel": "Steel Shovel",
+      "item.minecraft_reforged.steel_hoe": "Steel Hoe",
+      "item.minecraft_reforged.refiner": "Refiner",
+      "item.minecraft_reforged.alloyer": "Alloyer",
+      "item.minecraft_reforged.solar_generator": "Solar Generator",
+      "item.minecraft_reforged.palladium_ore": "Palladium Ore",
+      "item.minecraft_reforged.platinum_ore": "Platinum Ore",
+      "item.minecraft_reforged.battery_upgraded": "Battery",
+      "item.minecraft_reforged.battery_base": "Battery",
+      "item.minecraft_reforged.supercharged_redstone_block": "Supercharged Redstone Block",
+      "item.minecraft_reforged.titanium_ore": "Titanium Ore",
+      "item.minecraft_reforged.raw_titanium": "Raw Titanium",
+      "item.minecraft_reforged.titanium_ingot": "Titanium Ingot",
+      "item.minecraft_reforged.sealed_storage_chamber": "Sealed Storage Chamber",
+      "item.minecraft_reforged.space_stone": "Space Stone",
+      "block.minecraft_reforged.battery_base": "Battery",
+      "block.minecraft_reforged.battery_upgraded": "Battery",
+      "block.minecraft_reforged.supercharged_redstone_block": "Supercharged Redstone Block",
+      "block.minecraft_reforged.titanium_ore": "Titanium Ore",
+      "block.minecraft_reforged.space_stone": "Space Stone",
+      "item.minecraft_reforged.lithium_ingot": "Lithium Ingot",
+      "block.minecraft_reforged.sulfur_ore": "Sulfur Ore",
+      "biome.minecraft_reforged.asteroid_fields": "Asteroid Fields"
+    }
+  },
+  "metadata": {
+    "files": [
+      "src/main/java/net/mcreator/minecraft_reforged/network/MenuStateUpdateMessage.java",
+      "src/main/java/net/mcreator/minecraft_reforged/init/MinecraftReforgedModMenus.java",
+      "src/main/java/net/mcreator/minecraft_reforged/init/MinecraftReforgedModScreens.java",
+      "src/main/java/net/mcreator/minecraft_reforged/init/MinecraftReforgedModFuels.java",
+      "src/main/resources/data/neoforge/data_maps/item/compostables.json",
+      "src/main/java/net/mcreator/minecraft_reforged/init/MinecraftReforgedModMobEffects.java",
+      "src/main/java/net/mcreator/minecraft_reforged/init/MinecraftReforgedModTrades.java",
+      "src/main/java/net/mcreator/minecraft_reforged/init/MinecraftReforgedModBlocks.java",
+      "src/main/java/net/mcreator/minecraft_reforged/init/MinecraftReforgedModBlockEntities.java",
+      "src/main/java/net/mcreator/minecraft_reforged/init/MinecraftReforgedModItems.java",
+      "src/main/resources/META-INF/neoforge.mods.toml",
+      "src/main/java/net/mcreator/minecraft_reforged/MinecraftReforgedMod.java",
+      "src/main/resources/pack.mcmeta",
+      "src/main/java/net/mcreator/minecraft_reforged/init/MinecraftReforgedModTabs.java"
+    ]
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": [
+      {
+        "name": "Refiner",
+        "children": [
+          {
+            "name": "Blocks",
+            "children": []
+          },
+          {
+            "name": "GUI",
+            "children": [
+              {
+                "name": "refining",
+                "children": []
+              },
+              {
+                "name": "fuel",
+                "children": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Alloyer",
+        "children": [
+          {
+            "name": "Blocks",
+            "children": [
+              {
+                "name": "Recipes",
+                "children": []
+              }
+            ]
+          },
+          {
+            "name": "GUI",
+            "children": []
+          }
+        ]
+      },
+      {
+        "name": "Solar Generator",
+        "children": []
+      },
+      {
+        "name": "batteries",
+        "children": [
+          {
+            "name": "Base",
+            "children": []
+          },
+          {
+            "name": "Upgraded",
+            "children": []
+          },
+          {
+            "name": "Elite",
+            "children": []
+          },
+          {
+            "name": "OverClocked",
+            "children": []
+          },
+          {
+            "name": "Cosmic",
+            "children": []
+          },
+          {
+            "name": "Universal",
+            "children": []
+          },
+          {
+            "name": "Multiversal",
+            "children": []
+          }
+        ]
+      }
+    ]
+  },
+  "workspaceSettings": {
+    "modid": "minecraft_reforged",
+    "modName": "Minecraft Reforged",
+    "version": "0.2.2.4",
+    "author": "Theangryblackhole",
+    "websiteURL": "https://mcreator.net",
+    "license": "MIT License",
+    "serverSideOnly": false,
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "neoforge-1.21.1",
+    "credits": "Created using mod maker MCreator - https://mcreator.net/about",
+    "modElementsPackage": "net.mcreator.minecraft_reforged"
+  },
+  "mcreatorVersion": 202500345720
+}
